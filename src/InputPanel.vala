@@ -18,9 +18,9 @@ public class Sound.InputPanel : Gtk.Box {
         margin_bottom = 12;
 
         var no_device_grid = new Granite.Placeholder (
-            _("No Connected Audio Devices Detected")
+            _("No Microphones Found")
         ) {
-            description = _("Check that all cables are securely attached and audio input devices are powered on."),
+            description = _("Check that microphones, headsets, or webcams are plugged in and turned on."),
             icon = new ThemedIcon ("audio-input-microphone-symbolic")
         };
 
