@@ -22,7 +22,7 @@ public class Sound.Plug : Switchboard.Plug {
         Object (category: Category.HARDWARE,
                 code_name: "io.elementary.settings.sound",
                 display_name: _("Sound"),
-                description: _("Change sound and microphone volume"),
+                description: _("Change speakers, microphones, and app volume"),
                 icon: "multimedia-volume-control",
                 supported_settings: settings);
     }
@@ -93,6 +93,10 @@ public class Sound.Plug : Switchboard.Plug {
         var search_results = new Gee.TreeMap<string, string> ();
         search_results.set ("%s → %s".printf (display_name, _("Output")), "output");
         search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("Device")), "output");
+        search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("Speakers and Headphones")), "output");
+        search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("Fix Missing Sound")), "output");
+        search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("HDMI Audio")), "output");
+        search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("Bluetooth Audio")), "output");
         search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("Event Alerts")), "output");
         search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("Port")), "output");
         search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("Volume")), "output");
@@ -101,10 +105,14 @@ public class Sound.Plug : Switchboard.Plug {
         search_results.set ("%s → %s → %s".printf (display_name, _("Output"), _("Test Speakers")), "output");
         search_results.set ("%s → %s".printf (display_name, _("Input")), "input");
         search_results.set ("%s → %s → %s".printf (display_name, _("Input"), _("Device")), "input");
+        search_results.set ("%s → %s → %s".printf (display_name, _("Input"), _("Microphone Not Working")), "input");
+        search_results.set ("%s → %s → %s".printf (display_name, _("Input"), _("Headset Microphone")), "input");
         search_results.set ("%s → %s → %s".printf (display_name, _("Input"), _("Port")), "input");
         search_results.set ("%s → %s → %s".printf (display_name, _("Input"), _("Volume")), "input");
         search_results.set ("%s → %s → %s".printf (display_name, _("Input"), _("Enable")), "input");
         search_results.set ("%s → %s".printf (display_name, _("Applications")), "applications");
+        search_results.set ("%s → %s → %s".printf (display_name, _("Applications"), _("App Volume")), "applications");
+        search_results.set ("%s → %s → %s".printf (display_name, _("Applications"), _("Per-App Volume")), "applications");
         return search_results;
     }
 }

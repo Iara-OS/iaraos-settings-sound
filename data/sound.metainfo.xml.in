@@ -8,7 +8,7 @@
 
   <icon type="stock">multimedia-volume-control</icon>
   <name>Sound Settings</name>
-  <summary>Change sound and microphone volume</summary>
+  <summary>Change speakers, microphones, and app volume</summary>
 
   <screenshots>
     <screenshot type="default">
